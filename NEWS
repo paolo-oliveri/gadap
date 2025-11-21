@@ -1,0 +1,5 @@
+$Id: NEWS,v 1.1.1.1 2007/08/23 01:52:11 dasilva Exp $
+
+Version 3.7.0
+
+Upgraded to libdap 3.7.3. It also install gadap-config.

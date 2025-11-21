@@ -1,0 +1,43 @@
+
+$Id: INSTALL,v 1.1.1.1 2007/08/23 01:52:12 dasilva Exp $
+
+Installing gadap (formerly know as gadods), the GrADS DAP client library 
+
+---------------------------------------------------------------------------
+
+BUILDING THE SOFTWARE
+REQUIREMENTS
+NOTES
+
+---------------------------------------------------------------------------
+
+BUILDING THE SOFTWARE
+
+1) Type `./configure' at the system prompt. On some systems you may have to
+   type `sh configure.' If you installed libdap++ in a directory that's not 
+   on your PATH, make sure to add <<libdap++ prefix>>/bin to PATH.
+
+2) Type `make' to build the library and dncdump (a DAP2-enabled version of
+   ncdump). 
+
+3) Type 'make install' to install the library. The library installs in
+   /usr/local/lib by default; to change this use the --prefix option of
+   configure to specify a prefix directory different than /usr/local (e.g.,
+   to use /opt/opendap run configure as ./configure --prefix=/opt/opendap).
+   The library's header files are installed in $prefix/include/libnc-dap and
+   the DAP-enabled ncdump installs in $prefix/bin.
+
+4) Optionally run the test: cd test; ./test.sh
+
+REQUIREMENTS
+
+  o You need to have the DAP library version 3.7.3 or greater, libcurl, and
+    libxml2. If you have installed libdap you should be all set.
+
+  o To build from a fresh SVN checkout, you'll need automake 1.9.2, autoconf
+    2.59 (2.57 will probably work and that's what's listed in the configure.ac
+    file). Earlier versions may work, but may cause
+    problems, particularly with the 'distcheck' target for make. Given those
+    requirements, use 'autoreconf --force --verbose' and then build as
+    described above.
+

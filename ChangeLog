@@ -1,0 +1,25 @@
+2007-08-24  Patrice Dumas <pertusus@free.fr>
+
+	use the latest libdap.m4 macro with pkgconfig support.
+	fixes in gadap-config.in and gadap.pc.in.
+	make make distcheck work.
+	add shared libraries.
+	test is a check program, not to be installed.
+
+2007-08-12  Arlindo da Silva (dasilva@alum.mit.edu)
+
+	Refactored old libgados. Started with modifed version by
+	James Gallagher <jgallagher@opendap.org> for DAP v3.5, with
+	patches by Patrice Dumas.  
+
+	Changed name from "gadods" to "gadap" to keep up with renaming of
+	DODS. Eliminated any attempt to build with older versions of
+	libdap. Like nc-dap, it requires at least libdap 3.7.3. Set
+	version of this library to 3.7.0 to indicate relation to libdap 
+	version.
+
+	Fixed Makefile.am, configure.ac.
+
+	Introduced gadap-config, borrowing from nc-dap.
+	
+

@@ -1,0 +1,12 @@
+prefix=@prefix@
+exec_prefix=@exec_prefix@
+libdir=@libdir@
+includedir=@includedir@
+
+Name: @PACKAGE@
+Description: A simple OpenDAP based library for in-situ data
+Version: @VERSION@
+Libs: -L${libdir} -lgadap
+@dap_private@
+Cflags: -I${includedir}
+
