@@ -57,6 +57,8 @@ make install DESTDIR=$RPM_BUILD_ROOT
 %exclude %{_bindir}/test
 
 %changelog
+* Thu May 22 2025 Paolo Oliveri <paul@oliveri.info> 2.0.2-0
+- Rebuilt for Fedora 42
 * Mon Mar 17 2025 Paolo Oliveri <paul@oliveri.info> 2.0.2-0
 - Rebuilt for EL 10
 * Thu Nov 16 2023 Paolo Oliveri <paul@oliveri.info> 2.0.2-0
