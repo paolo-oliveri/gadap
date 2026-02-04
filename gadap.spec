@@ -16,8 +16,7 @@ Group:          Applications/Engineering
 License:        GPLv2 and MIT
 URL:            http://cola.gmu.edu/grads/gadoc/supplibs.html
 
-Source0:        https://sourceforge.net/projects/opengrads/files/supplibs/2.4.0/gadap-2.0.2.tar.gz
-# Correct source0:        https://sourceforge.net/projects/opengrads/files/supplibs/2.4.0/supplibs-2.4.0.tar.gz
+Source0:        https://github.com/paolo-oliveri/gadap/archive/refs/tags/v%{version}.tar.gz
 
 BuildRequires:  gcc gcc-c++ automake autoconf libtool make
 BuildRequires:  libdap-devel libtirpc-devel libxml2-devel
